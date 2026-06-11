@@ -1,0 +1,6 @@
+Change Component Designator: OldDesignator=JP? NewDesignator=JP1
+Added Member To Class: ClassName=Sheet1 Member=Component C1 2.2uF
+Added Member To Class: ClassName=Sheet1 Member=Component C2 100nF
+Added Member To Class: ClassName=Sheet1 Member=Component C3 10nF
+Added Member To Class: ClassName=Sheet1 Member=Component JP1 JP 1x8 2.54
+Added Member To Class: ClassName=Sheet1 Member=Component U3 MIC5219-3.3YM5-TR
